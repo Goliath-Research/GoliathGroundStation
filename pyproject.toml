@@ -7,7 +7,7 @@ name = "goliathgroundstation"
 version = "0.1.0"
 description = "GoliathApp specialization for launch-ops ground station (packaging shell; runtime migrates in later phases)."
 readme = "README.md"
-requires-python = ">=3.10,<3.15"
+requires-python = ">=3.10,<3.16"
 license = "MIT"
 authors = [{ name = "Goliath Research" }]
 keywords = ["ground-station", "opc-ua", "goliath", "launch-ops"]
@@ -20,6 +20,7 @@ classifiers = [
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
 ]
 dependencies = []
 
