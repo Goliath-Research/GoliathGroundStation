@@ -53,6 +53,7 @@ python scripts/validate_deploy_target.py deploy/targets/goliath-ground-test.exam
 | [GoliathApp](https://github.com/Goliath-Research/GoliathApp) | Platform (RBAC, portal shell, DomainPrograms); Ground Station adds required batch I&T programs in Phase 3 |
 | [GoliathOmics](https://github.com/Goliath-Research/GoliathOmics) | Parallel customization pattern (genomics; uses workflow workers) |
 | [GoliathWeb](https://github.com/Goliath-Research/GoliathWeb) | Public catalog (Phase 1 product page) |
+| [GoliathApp: Enterprise Application Concepts](https://goliath-research.github.io/GoliathApp-Enterprise-Concepts/) | Course 1 (Goliath Research Academy): Meta model, RBAC, workflows, and audit ledgers |
 
 ## License
 

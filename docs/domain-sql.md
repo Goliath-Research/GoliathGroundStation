@@ -16,7 +16,7 @@ Live telemetry (singleton gateway → OPC UA) does **not** use GoliathApp claim/
 - **`config`** — vehicle/packet/server configuration (legacy SQL Server `AstraConfig`).
 - **`testlog`** — exported test rows and related objects (legacy `AstraTestLog`), plus **`testlog.it_event`** for durable sensor/actuator/system I&T events ([`04_it_event_log.sql`](../database/schema/04_it_event_log.sql), [domain-programs.md](domain-programs.md)).
 
-Collations `config.mssql_order` and `testlog.mssql_order` require ICU (`und-u-ka-noignore`) so field ordering matches the historical SQL Server layout. Use PostgreSQL 16+ builds with ICU (Ubuntu 24.04 packages, official `postgres:16` images).
+Collations `config.mssql_order` and `testlog.mssql_order` require ICU (`und-u-ka-noignore`) so field ordering matches the historical SQL Server layout. Use PostgreSQL 16+ builds with ICU (standard platform target: **PostgreSQL 19** on **Ubuntu 26.04** or official `postgres:19` images).
 
 ## Apply order
 
