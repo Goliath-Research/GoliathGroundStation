@@ -1,7 +1,12 @@
-__pycache__/
+﻿__pycache__/
 *.py[cod]
 *.egg-info/
 .venv/
 dist/
 build/
 database/schema/02_data.sql
+
+# Proprietary proposal volumes and internal claim-boundary notes
+proposals/*/technical-proposal.html
+proposals/*/*-Technical-Proposal.pdf
+proposals/*/*-capability-inventory.md
